@@ -1,7 +1,7 @@
 {
   "name": "tax-ai-podatki",
   "displayName": "Tax AI – polskie podatki",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Tax AI od Legal AI: polskie podatki w Claude dla biur rachunkowych, doradców podatkowych i księgowych: interpretacje podatkowe, wyroki NSA i WSA, przepisy z brzmieniem na dzień, biała lista VAT i VIES, kursy NBP, odsetki za zwłokę, stawki, limity i terminy, z dosłownymi cytatami i liczbami liczonymi przez serwer.",
   "author": {
     "name": "Legal AI sp. z o.o.",
