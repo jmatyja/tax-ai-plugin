@@ -1,0 +1,37 @@
+{
+  "name": "tax-ai",
+  "displayName": "Tax AI – polskie podatki",
+  "version": "0.2.1",
+  "description": "Tax AI od Legal AI: polskie podatki w Claude dla biur rachunkowych, doradców podatkowych i księgowych: interpretacje podatkowe, wyroki NSA i WSA, przepisy z brzmieniem na dzień, biała lista VAT i VIES, kursy NBP, odsetki za zwłokę, stawki, limity i terminy, z dosłownymi cytatami i liczbami liczonymi przez serwer.",
+  "author": {
+    "name": "Legal AI sp. z o.o.",
+    "email": "kontakt@legal-ai.pl",
+    "url": "https://tax-ai.pl"
+  },
+  "homepage": "https://tax-ai.pl/pomoc",
+  "documentationUrl": "https://tax-ai.pl/pomoc",
+  "supportUrl": "https://tax-ai.pl/kontakt",
+  "privacyPolicyUrl": "https://tax-ai.pl/polityka-prywatnosci",
+  "termsOfServiceUrl": "https://tax-ai.pl/regulamin",
+  "license": "MIT",
+  "icon": "./assets/icon.svg",
+  "keywords": [
+    "podatki",
+    "VAT",
+    "PIT",
+    "CIT",
+    "ryczałt",
+    "Ordynacja podatkowa",
+    "interpretacje podatkowe",
+    "NSA",
+    "WSA",
+    "biała lista VAT",
+    "VIES",
+    "kurs NBP",
+    "odsetki za zwłokę",
+    "biuro rachunkowe",
+    "doradca podatkowy",
+    "księgowość",
+    "polish tax"
+  ]
+}

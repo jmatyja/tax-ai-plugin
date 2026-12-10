@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "podatki": {
+      "type": "http",
+      "url": "https://tax-ai.pl/mcp"
+    }
+  }
+}
